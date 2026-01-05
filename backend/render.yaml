@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: booking-manager-backend
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        fromDatabase:
+          name: booking-manager-db
+          property: connectionString
+
+databases:
+  - name: booking-manager-db
+    databaseName: booking_manager
+    user: booking_user
