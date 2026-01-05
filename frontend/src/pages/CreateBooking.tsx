@@ -241,7 +241,7 @@ const CreateBooking: React.FC = () => {
               placeholder="Any additional notes or special requests..."
             />
             <p className="mt-1 text-sm text-gray-500">
-              {formData.notes.length}/500 characters
+              {(formData.notes || "").length}/500 characters
             </p>
           </div>
 
