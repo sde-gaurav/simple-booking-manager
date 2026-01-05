@@ -141,13 +141,16 @@ booking-manager/
 
 Building this project reinforced several key full-stack development concepts:
 
-1. **REST API Design** - Creating clean, RESTful endpoints with proper HTTP methods
-2. **Database Integration** - Using MongoDB with Mongoose for data persistence
-3. **Type Safety** - Implementing TypeScript across both frontend and backend
-4. **Modern React** - Using functional components with hooks and modern patterns
-5. **Responsive Design** - Creating mobile-friendly layouts with Tailwind CSS
-6. **Error Handling** - Implementing proper error handling and validation
-7. **Project Structure** - Organizing code with clean separation of concerns
+1. **REST API Design** - Creating clean, RESTful endpoints with proper HTTP methods and status codes
+2. **Database Integration** - Using MongoDB with Mongoose for data persistence and schema validation
+3. **Type Safety** - Implementing TypeScript across both frontend and backend for better code reliability
+4. **Modern React** - Using functional components with hooks, React Router, and modern patterns
+5. **Responsive Design** - Creating mobile-friendly layouts with Tailwind CSS utility classes
+6. **Error Handling** - Implementing proper error handling and validation on both client and server
+7. **Project Structure** - Organizing code with clean separation of concerns (MVC pattern)
+8. **API Integration** - Using Axios for HTTP requests with proper error handling and loading states
+9. **Form Validation** - Implementing both client-side and server-side validation for data integrity
+10. **Development Workflow** - Setting up development environments, testing, and build processes
 
 ## Deployment
 
